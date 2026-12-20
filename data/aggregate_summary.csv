@@ -1,0 +1,18 @@
+dimension,group,order_count,total_order_value,shipped_order_count,processing_order_count,cancelled_order_count,shipped_order_value,pending_order_value,cancelled_order_value,shipped_quantity
+Overall,All records,48,147800,24,18,6,69800,47100,30900,36
+Order Month,2023-02,16,46100,8,6,2,21300,15200,9600,12
+Order Month,2023-03,32,101700,16,12,4,48500,31900,21300,24
+Product Category,BMX Bikes,2,1800,1,0,1,600,0,1200,1
+Product Category,E-Bikes,4,16600,2,2,0,10400,6200,0,4
+Product Category,Hybrid Bikes,2,3900,1,1,0,2400,1500,0,2
+Product Category,Kids Bikes,2,500,1,1,0,300,200,0,2
+Product Category,Mountain Bikes,16,50400,8,8,0,30400,20000,0,15
+Product Category,Road Bikes,12,48100,6,1,5,15800,2600,29700,7
+Product Category,Touring Bikes,10,26500,5,5,0,9900,16600,0,5
+Product Size,L,24,51400,12,12,0,24500,26900,0,12
+Product Size,M,24,96400,12,6,6,45300,20200,30900,24
+Payment Method,Credit Card,29,84200,18,5,6,38400,14900,30900,24
+Payment Method,PayPal,19,63600,6,13,0,31400,32200,0,12
+Order Status,Cancelled,6,30900,0,0,6,0,0,30900,0
+Order Status,Processing,18,47100,0,18,0,0,47100,0,0
+Order Status,Shipped,24,69800,24,0,0,69800,0,0,36
